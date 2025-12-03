@@ -1,0 +1,12 @@
+Release Name:           dm-frdmmcxw72-wireless-uart-15-4-mac-app
+Release Version:        1.0
+Outgoing License:       LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025 
+licence in files:       Licence.txt
+Description:            This is a demo example application for a baremetal IEEE802.15.4 MAC application running on FRDM MCX W72.
+                        It enables creating a IEEE802.15.4 network by creating a IEEE802.15.4 PAN coordinator and adding a IEEE802.15.4
+                        end device with or without low power support. After creating and joining the network, the boards can send and
+                        receive characters entered on the serial interface.
+Release location:       https://github.com/nxp-appcodehub/dm-frdmmcxw72-wireless-uart-15-4-mac-app
+Origin:                 NXP (BSD-3-clause)
+                        NXP (BSD-2-Clause-NetBSD)
+                        ARM CMSIS v6.1.0 (Apache-2.0) - https://github.com/ARM-software/CMSIS_5
